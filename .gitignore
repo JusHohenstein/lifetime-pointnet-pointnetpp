@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+
+log/
+training_runs/
+checkpoints/
+*.pth
+
+data/
+shapenet_processed/
+shapenet_processed_lifetime*/
